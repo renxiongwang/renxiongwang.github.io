@@ -8,7 +8,7 @@ h1{font-size:clamp(2.1rem,6vw,3rem);line-height:1.1;letter-spacing:-.02em;margin
 .zh{font-size:.6em;font-weight:500;letter-spacing:.04em;color:var(--muted);white-space:nowrap;margin-left:.2em}
 h2{font-size:1.3rem;margin:0 0 20px}
 h3{font-size:1rem;margin:0;line-height:1.45}
-p{margin:0 0 14px;max-width:760px}
+p{margin:0 0 14px}
 a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .role,.meta,.when,footer{color:var(--muted)}
